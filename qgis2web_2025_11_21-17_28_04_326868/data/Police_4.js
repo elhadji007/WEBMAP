@@ -1,0 +1,1 @@
+var json_Police_4 = {"type":"FeatureCollection","name":"Police_4","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":null,"Nom":"Police Wakhinane"},"geometry":{"type":"Point","coordinates":[-17.376411284109036,14.787631559253073]}}]}
